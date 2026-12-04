@@ -1,17 +1,17 @@
-#Skeleton Escape Game
+# Skeleton Escape Game
 
-A Pygame game where skeletons fall from the top of the screen and player must dodge them. The score increases for every obstacle that passes safely.
+A Pygame game where skeletons fall from the top of the screen and the player must dodge them. The score increases for every obstacle that passes safely.
 
-## Tech used
-_Python
-_Pygame
+## Tech Used
+- Python
+- Pygame
 
-## How to run
-1.Install Python
-2.Run:pip install pyame
-3.Run: Python run_game.py
+## How to Run
+1. Install Python
+2. Run: pip install pygame
+3. Run: python run_game.py
 
-## Features 
-1.Falling skeleton obstcles
-2.Score tracking
-3.Gameover screen showing your last score
+## Features
+- Falling skeleton obstacles
+- Score tracking
+- Game Over screen showing your last score
